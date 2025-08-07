@@ -1,0 +1,577 @@
+package com.mapbox.mapboxsdk;
+
+public final class R {
+    public static final class attr {
+        public static final int alpha;
+        public static final int buttonSize;
+        public static final int circleCrop;
+        public static final int colorScheme;
+        public static final int coordinatorLayoutStyle;
+        public static final int font;
+        public static final int fontProviderAuthority;
+        public static final int fontProviderCerts;
+        public static final int fontProviderFetchStrategy;
+        public static final int fontProviderFetchTimeout;
+        public static final int fontProviderPackage;
+        public static final int fontProviderQuery;
+        public static final int fontStyle;
+        public static final int fontVariationSettings;
+        public static final int fontWeight;
+        public static final int imageAspectRatio;
+        public static final int imageAspectRatioAdjust;
+        public static final int keylines;
+        public static final int layout_anchor;
+        public static final int layout_anchorGravity;
+        public static final int layout_behavior;
+        public static final int layout_dodgeInsetEdges;
+        public static final int layout_insetEdge;
+        public static final int layout_keyline;
+        public static final int mapbox_accuracyAlpha;
+        public static final int mapbox_accuracyAnimationEnabled;
+        public static final int mapbox_accuracyColor;
+        public static final int mapbox_apiBaseUri;
+        public static final int mapbox_apiBaseUrl;
+        public static final int mapbox_backgroundDrawable;
+        public static final int mapbox_backgroundDrawableStale;
+        public static final int mapbox_backgroundStaleTintColor;
+        public static final int mapbox_backgroundTintColor;
+        public static final int mapbox_bearingDrawable;
+        public static final int mapbox_bearingTintColor;
+        public static final int mapbox_bl_arrowDirection;
+        public static final int mapbox_bl_arrowHeight;
+        public static final int mapbox_bl_arrowPosition;
+        public static final int mapbox_bl_arrowWidth;
+        public static final int mapbox_bl_bubbleColor;
+        public static final int mapbox_bl_cornersRadius;
+        public static final int mapbox_bl_strokeColor;
+        public static final int mapbox_bl_strokeWidth;
+        public static final int mapbox_cameraBearing;
+        public static final int mapbox_cameraPitchMax;
+        public static final int mapbox_cameraPitchMin;
+        public static final int mapbox_cameraTargetLat;
+        public static final int mapbox_cameraTargetLng;
+        public static final int mapbox_cameraTilt;
+        public static final int mapbox_cameraZoom;
+        public static final int mapbox_cameraZoomMax;
+        public static final int mapbox_cameraZoomMin;
+        public static final int mapbox_compassAnimationEnabled;
+        public static final int mapbox_cross_source_collisions;
+        public static final int mapbox_elevation;
+        public static final int mapbox_enableStaleState;
+        public static final int mapbox_enableTilePrefetch;
+        public static final int mapbox_enableZMediaOverlay;
+        public static final int mapbox_foregroundDrawable;
+        public static final int mapbox_foregroundDrawableStale;
+        public static final int mapbox_foregroundLoadColor;
+        public static final int mapbox_foregroundStaleTintColor;
+        public static final int mapbox_foregroundTintColor;
+        public static final int mapbox_gpsDrawable;
+        public static final int mapbox_iconPaddingBottom;
+        public static final int mapbox_iconPaddingLeft;
+        public static final int mapbox_iconPaddingRight;
+        public static final int mapbox_iconPaddingTop;
+        public static final int mapbox_layer_above;
+        public static final int mapbox_layer_below;
+        public static final int mapbox_localIdeographEnabled;
+        public static final int mapbox_localIdeographFontFamilies;
+        public static final int mapbox_localIdeographFontFamily;
+        public static final int mapbox_maxZoomIconScale;
+        public static final int mapbox_minZoomIconScale;
+        public static final int mapbox_pixelRatio;
+        public static final int mapbox_prefetchZoomDelta;
+        public static final int mapbox_pulsingLocationCircleAlpha;
+        public static final int mapbox_pulsingLocationCircleColor;
+        public static final int mapbox_pulsingLocationCircleDuration;
+        public static final int mapbox_pulsingLocationCircleEnabled;
+        public static final int mapbox_pulsingLocationCircleFadeEnabled;
+        public static final int mapbox_pulsingLocationCircleInterpolator;
+        public static final int mapbox_pulsingLocationCircleRadius;
+        public static final int mapbox_renderTextureMode;
+        public static final int mapbox_renderTextureTranslucentSurface;
+        public static final int mapbox_staleStateTimeout;
+        public static final int mapbox_trackingAnimationDurationMultiplier;
+        public static final int mapbox_trackingGesturesManagement;
+        public static final int mapbox_trackingInitialMoveThreshold;
+        public static final int mapbox_trackingMultiFingerMoveThreshold;
+        public static final int mapbox_uiAttribution;
+        public static final int mapbox_uiAttributionGravity;
+        public static final int mapbox_uiAttributionMarginBottom;
+        public static final int mapbox_uiAttributionMarginLeft;
+        public static final int mapbox_uiAttributionMarginRight;
+        public static final int mapbox_uiAttributionMarginTop;
+        public static final int mapbox_uiAttributionTintColor;
+        public static final int mapbox_uiCompass;
+        public static final int mapbox_uiCompassDrawable;
+        public static final int mapbox_uiCompassFadeFacingNorth;
+        public static final int mapbox_uiCompassGravity;
+        public static final int mapbox_uiCompassMarginBottom;
+        public static final int mapbox_uiCompassMarginLeft;
+        public static final int mapbox_uiCompassMarginRight;
+        public static final int mapbox_uiCompassMarginTop;
+        public static final int mapbox_uiDoubleTapGestures;
+        public static final int mapbox_uiHorizontalScrollGestures;
+        public static final int mapbox_uiLogo;
+        public static final int mapbox_uiLogoGravity;
+        public static final int mapbox_uiLogoMarginBottom;
+        public static final int mapbox_uiLogoMarginLeft;
+        public static final int mapbox_uiLogoMarginRight;
+        public static final int mapbox_uiLogoMarginTop;
+        public static final int mapbox_uiQuickZoomGestures;
+        public static final int mapbox_uiRotateGestures;
+        public static final int mapbox_uiScrollGestures;
+        public static final int mapbox_uiTiltGestures;
+        public static final int mapbox_uiZoomGestures;
+        public static final int scopeUris;
+        public static final int statusBarBackground;
+        public static final int ttcIndex;
+
+    }
+
+    public static final class color {
+        public static final int common_google_signin_btn_text_dark;
+        public static final int common_google_signin_btn_text_dark_default;
+        public static final int common_google_signin_btn_text_dark_disabled;
+        public static final int common_google_signin_btn_text_dark_focused;
+        public static final int common_google_signin_btn_text_dark_pressed;
+        public static final int common_google_signin_btn_text_light;
+        public static final int common_google_signin_btn_text_light_default;
+        public static final int common_google_signin_btn_text_light_disabled;
+        public static final int common_google_signin_btn_text_light_focused;
+        public static final int common_google_signin_btn_text_light_pressed;
+        public static final int common_google_signin_btn_tint;
+        public static final int mapbox_blue;
+        public static final int mapbox_gray;
+        public static final int mapbox_gray_dark;
+        public static final int mapbox_location_layer_blue;
+        public static final int mapbox_location_layer_gray;
+        public static final int notification_action_color_filter;
+        public static final int notification_icon_bg_color;
+        public static final int notification_material_background_media_default_color;
+        public static final int primary_text_default_material_dark;
+        public static final int ripple_material_light;
+        public static final int secondary_text_default_material_dark;
+        public static final int secondary_text_default_material_light;
+
+    }
+
+    public static final class dimen {
+        public static final int compat_button_inset_horizontal_material;
+        public static final int compat_button_inset_vertical_material;
+        public static final int compat_button_padding_horizontal_material;
+        public static final int compat_button_padding_vertical_material;
+        public static final int compat_control_corner_material;
+        public static final int compat_notification_large_icon_max_height;
+        public static final int compat_notification_large_icon_max_width;
+        public static final int mapbox_angular_velocity_multiplier;
+        public static final int mapbox_defaultMultiTapMovementThreshold;
+        public static final int mapbox_defaultScaleSpanSinceStartThreshold;
+        public static final int mapbox_defaultShovePixelThreshold;
+        public static final int mapbox_density_constant;
+        public static final int mapbox_eight_dp;
+        public static final int mapbox_four_dp;
+        public static final int mapbox_infowindow_margin;
+        public static final int mapbox_infowindow_tipview_width;
+        public static final int mapbox_internalMinSpan23;
+        public static final int mapbox_internalMinSpan24;
+        public static final int mapbox_locationComponentTrackingInitialMoveThreshold;
+        public static final int mapbox_locationComponentTrackingMultiFingerMoveThreshold;
+        public static final int mapbox_minimum_angled_scale_speed;
+        public static final int mapbox_minimum_angular_velocity;
+        public static final int mapbox_minimum_scale_span_when_rotating;
+        public static final int mapbox_minimum_scale_speed;
+        public static final int mapbox_minimum_scale_velocity;
+        public static final int mapbox_my_locationview_outer_circle;
+        public static final int mapbox_ninety_two_dp;
+        public static final int notification_action_icon_size;
+        public static final int notification_action_text_size;
+        public static final int notification_big_circle_margin;
+        public static final int notification_content_margin_start;
+        public static final int notification_large_icon_height;
+        public static final int notification_large_icon_width;
+        public static final int notification_main_column_padding_top;
+        public static final int notification_media_narrow_margin;
+        public static final int notification_right_icon_size;
+        public static final int notification_right_side_padding_top;
+        public static final int notification_small_icon_background_padding;
+        public static final int notification_small_icon_size_as_large;
+        public static final int notification_subtext_size;
+        public static final int notification_top_pad;
+        public static final int notification_top_pad_large_text;
+        public static final int subtitle_corner_radius;
+        public static final int subtitle_outline_width;
+        public static final int subtitle_shadow_offset;
+        public static final int subtitle_shadow_radius;
+
+    }
+
+    public static final class drawable {
+        public static final int common_full_open_on_phone;
+        public static final int common_google_signin_btn_icon_dark;
+        public static final int common_google_signin_btn_icon_dark_focused;
+        public static final int common_google_signin_btn_icon_dark_normal;
+        public static final int common_google_signin_btn_icon_dark_normal_background;
+        public static final int common_google_signin_btn_icon_disabled;
+        public static final int common_google_signin_btn_icon_light;
+        public static final int common_google_signin_btn_icon_light_focused;
+        public static final int common_google_signin_btn_icon_light_normal;
+        public static final int common_google_signin_btn_icon_light_normal_background;
+        public static final int common_google_signin_btn_text_dark;
+        public static final int common_google_signin_btn_text_dark_focused;
+        public static final int common_google_signin_btn_text_dark_normal;
+        public static final int common_google_signin_btn_text_dark_normal_background;
+        public static final int common_google_signin_btn_text_disabled;
+        public static final int common_google_signin_btn_text_light;
+        public static final int common_google_signin_btn_text_light_focused;
+        public static final int common_google_signin_btn_text_light_normal;
+        public static final int common_google_signin_btn_text_light_normal_background;
+        public static final int googleg_disabled_color_18;
+        public static final int googleg_standard_color_18;
+        public static final int mapbox_compass_icon;
+        public static final int mapbox_info_bg_selector;
+        public static final int mapbox_info_icon_default;
+        public static final int mapbox_info_icon_selected;
+        public static final int mapbox_logo_helmet;
+        public static final int mapbox_logo_icon;
+        public static final int mapbox_marker_icon_default;
+        public static final int mapbox_markerview_icon_default;
+        public static final int mapbox_mylocation_bg_shape;
+        public static final int mapbox_mylocation_icon_bearing;
+        public static final int mapbox_mylocation_icon_default;
+        public static final int mapbox_popup_window_transparent;
+        public static final int mapbox_rounded_corner;
+        public static final int mapbox_user_bearing_icon;
+        public static final int mapbox_user_icon;
+        public static final int mapbox_user_icon_shadow;
+        public static final int mapbox_user_icon_stale;
+        public static final int mapbox_user_puck_icon;
+        public static final int mapbox_user_stroke_icon;
+        public static final int notification_action_background;
+        public static final int notification_bg;
+        public static final int notification_bg_low;
+        public static final int notification_bg_low_normal;
+        public static final int notification_bg_low_pressed;
+        public static final int notification_bg_normal;
+        public static final int notification_bg_normal_pressed;
+        public static final int notification_icon_background;
+        public static final int notification_template_icon_bg;
+        public static final int notification_template_icon_low_bg;
+        public static final int notification_tile_bg;
+        public static final int notify_panel_notification_icon_bg;
+
+    }
+
+    public static final class id {
+        public static final int action0;
+        public static final int action_container;
+        public static final int action_divider;
+        public static final int action_image;
+        public static final int action_text;
+        public static final int actions;
+        public static final int adjust_height;
+        public static final int adjust_width;
+        public static final int async;
+        public static final int auto;
+        public static final int blocking;
+        public static final int bottom;
+        public static final int cancel_action;
+        public static final int chronometer;
+        public static final int dark;
+        public static final int end;
+        public static final int end_padder;
+        public static final int forever;
+        public static final int icon;
+        public static final int icon_group;
+        public static final int icon_only;
+        public static final int image;
+        public static final int info;
+        public static final int infowindow_description;
+        public static final int infowindow_title;
+        public static final int italic;
+        public static final int left;
+        public static final int light;
+        public static final int line1;
+        public static final int line3;
+        public static final int media_actions;
+        public static final int none;
+        public static final int normal;
+        public static final int notification_background;
+        public static final int notification_main_column;
+        public static final int notification_main_column_container;
+        public static final int right;
+        public static final int right_icon;
+        public static final int right_side;
+        public static final int standard;
+        public static final int start;
+        public static final int status_bar_latest_event_content;
+        public static final int tag_transition_group;
+        public static final int tag_unhandled_key_event_manager;
+        public static final int tag_unhandled_key_listeners;
+        public static final int text;
+        public static final int text2;
+        public static final int time;
+        public static final int title;
+        public static final int top;
+        public static final int wide;
+
+    }
+
+    public static final class integer {
+        public static final int cancel_button_image_alpha;
+        public static final int google_play_services_version;
+        public static final int status_bar_notification_info_maxnum;
+
+    }
+
+    public static final class layout {
+        public static final int mapbox_attribution_list_item;
+        public static final int mapbox_infowindow_content;
+        public static final int mapbox_view_image_marker;
+        public static final int notification_action;
+        public static final int notification_action_tombstone;
+        public static final int notification_media_action;
+        public static final int notification_media_cancel_action;
+        public static final int notification_template_big_media;
+        public static final int notification_template_big_media_custom;
+        public static final int notification_template_big_media_narrow;
+        public static final int notification_template_big_media_narrow_custom;
+        public static final int notification_template_custom_big;
+        public static final int notification_template_icon_group;
+        public static final int notification_template_lines_media;
+        public static final int notification_template_media;
+        public static final int notification_template_media_custom;
+        public static final int notification_template_part_chronometer;
+        public static final int notification_template_part_time;
+
+    }
+
+    public static final class string {
+        public static final int common_google_play_services_enable_button;
+        public static final int common_google_play_services_enable_text;
+        public static final int common_google_play_services_enable_title;
+        public static final int common_google_play_services_install_button;
+        public static final int common_google_play_services_install_text;
+        public static final int common_google_play_services_install_title;
+        public static final int common_google_play_services_notification_channel_name;
+        public static final int common_google_play_services_notification_ticker;
+        public static final int common_google_play_services_unknown_issue;
+        public static final int common_google_play_services_unsupported_text;
+        public static final int common_google_play_services_update_button;
+        public static final int common_google_play_services_update_text;
+        public static final int common_google_play_services_update_title;
+        public static final int common_google_play_services_updating_text;
+        public static final int common_google_play_services_wear_update_text;
+        public static final int common_open_on_phone;
+        public static final int common_signin_button_text;
+        public static final int common_signin_button_text_long;
+        public static final int mapbox_attributionErrorNoBrowser;
+        public static final int mapbox_attributionsDialogTitle;
+        public static final int mapbox_attributionsIconContentDescription;
+        public static final int mapbox_compassContentDescription;
+        public static final int mapbox_mapActionDescription;
+        public static final int mapbox_myLocationViewContentDescription;
+        public static final int mapbox_offline_error_region_definition_invalid;
+        public static final int mapbox_style_dark;
+        public static final int mapbox_style_light;
+        public static final int mapbox_style_mapbox_streets;
+        public static final int mapbox_style_outdoors;
+        public static final int mapbox_style_satellite;
+        public static final int mapbox_style_satellite_streets;
+        public static final int mapbox_style_traffic_day;
+        public static final int mapbox_style_traffic_night;
+        public static final int status_bar_notification_info_overflow;
+
+    }
+
+    public static final class style {
+        public static final int TextAppearance_Compat_Notification;
+        public static final int TextAppearance_Compat_Notification_Info;
+        public static final int TextAppearance_Compat_Notification_Info_Media;
+        public static final int TextAppearance_Compat_Notification_Line2;
+        public static final int TextAppearance_Compat_Notification_Line2_Media;
+        public static final int TextAppearance_Compat_Notification_Media;
+        public static final int TextAppearance_Compat_Notification_Time;
+        public static final int TextAppearance_Compat_Notification_Time_Media;
+        public static final int TextAppearance_Compat_Notification_Title;
+        public static final int TextAppearance_Compat_Notification_Title_Media;
+        public static final int Widget_Compat_NotificationActionContainer;
+        public static final int Widget_Compat_NotificationActionText;
+        public static final int Widget_Support_CoordinatorLayout;
+        public static final int mapbox_LocationComponent;
+
+    }
+
+    public static final class styleable {
+        public static final int[] ColorStateListItem;
+        public static final int ColorStateListItem_alpha;
+        public static final int ColorStateListItem_android_alpha;
+        public static final int ColorStateListItem_android_color;
+        public static final int[] CoordinatorLayout;
+        public static final int[] CoordinatorLayout_Layout;
+        public static final int CoordinatorLayout_Layout_android_layout_gravity;
+        public static final int CoordinatorLayout_Layout_layout_anchor;
+        public static final int CoordinatorLayout_Layout_layout_anchorGravity;
+        public static final int CoordinatorLayout_Layout_layout_behavior;
+        public static final int CoordinatorLayout_Layout_layout_dodgeInsetEdges;
+        public static final int CoordinatorLayout_Layout_layout_insetEdge;
+        public static final int CoordinatorLayout_Layout_layout_keyline;
+        public static final int CoordinatorLayout_keylines;
+        public static final int CoordinatorLayout_statusBarBackground;
+        public static final int[] FontFamily;
+        public static final int[] FontFamilyFont;
+        public static final int FontFamilyFont_android_font;
+        public static final int FontFamilyFont_android_fontStyle;
+        public static final int FontFamilyFont_android_fontVariationSettings;
+        public static final int FontFamilyFont_android_fontWeight;
+        public static final int FontFamilyFont_android_ttcIndex;
+        public static final int FontFamilyFont_font;
+        public static final int FontFamilyFont_fontStyle;
+        public static final int FontFamilyFont_fontVariationSettings;
+        public static final int FontFamilyFont_fontWeight;
+        public static final int FontFamilyFont_ttcIndex;
+        public static final int FontFamily_fontProviderAuthority;
+        public static final int FontFamily_fontProviderCerts;
+        public static final int FontFamily_fontProviderFetchStrategy;
+        public static final int FontFamily_fontProviderFetchTimeout;
+        public static final int FontFamily_fontProviderPackage;
+        public static final int FontFamily_fontProviderQuery;
+        public static final int[] GradientColor;
+        public static final int[] GradientColorItem;
+        public static final int GradientColorItem_android_color;
+        public static final int GradientColorItem_android_offset;
+        public static final int GradientColor_android_centerColor;
+        public static final int GradientColor_android_centerX;
+        public static final int GradientColor_android_centerY;
+        public static final int GradientColor_android_endColor;
+        public static final int GradientColor_android_endX;
+        public static final int GradientColor_android_endY;
+        public static final int GradientColor_android_gradientRadius;
+        public static final int GradientColor_android_startColor;
+        public static final int GradientColor_android_startX;
+        public static final int GradientColor_android_startY;
+        public static final int GradientColor_android_tileMode;
+        public static final int GradientColor_android_type;
+        public static final int[] LoadingImageView;
+        public static final int LoadingImageView_circleCrop;
+        public static final int LoadingImageView_imageAspectRatio;
+        public static final int LoadingImageView_imageAspectRatioAdjust;
+        public static final int[] SignInButton;
+        public static final int SignInButton_buttonSize;
+        public static final int SignInButton_colorScheme;
+        public static final int SignInButton_scopeUris;
+        public static final int[] mapbox_BubbleLayout;
+        public static final int mapbox_BubbleLayout_mapbox_bl_arrowDirection;
+        public static final int mapbox_BubbleLayout_mapbox_bl_arrowHeight;
+        public static final int mapbox_BubbleLayout_mapbox_bl_arrowPosition;
+        public static final int mapbox_BubbleLayout_mapbox_bl_arrowWidth;
+        public static final int mapbox_BubbleLayout_mapbox_bl_bubbleColor;
+        public static final int mapbox_BubbleLayout_mapbox_bl_cornersRadius;
+        public static final int mapbox_BubbleLayout_mapbox_bl_strokeColor;
+        public static final int mapbox_BubbleLayout_mapbox_bl_strokeWidth;
+        public static final int[] mapbox_LocationComponent;
+        public static final int mapbox_LocationComponent_mapbox_accuracyAlpha;
+        public static final int mapbox_LocationComponent_mapbox_accuracyAnimationEnabled;
+        public static final int mapbox_LocationComponent_mapbox_accuracyColor;
+        public static final int mapbox_LocationComponent_mapbox_backgroundDrawable;
+        public static final int mapbox_LocationComponent_mapbox_backgroundDrawableStale;
+        public static final int mapbox_LocationComponent_mapbox_backgroundStaleTintColor;
+        public static final int mapbox_LocationComponent_mapbox_backgroundTintColor;
+        public static final int mapbox_LocationComponent_mapbox_bearingDrawable;
+        public static final int mapbox_LocationComponent_mapbox_bearingTintColor;
+        public static final int mapbox_LocationComponent_mapbox_compassAnimationEnabled;
+        public static final int mapbox_LocationComponent_mapbox_elevation;
+        public static final int mapbox_LocationComponent_mapbox_enableStaleState;
+        public static final int mapbox_LocationComponent_mapbox_foregroundDrawable;
+        public static final int mapbox_LocationComponent_mapbox_foregroundDrawableStale;
+        public static final int mapbox_LocationComponent_mapbox_foregroundStaleTintColor;
+        public static final int mapbox_LocationComponent_mapbox_foregroundTintColor;
+        public static final int mapbox_LocationComponent_mapbox_gpsDrawable;
+        public static final int mapbox_LocationComponent_mapbox_iconPaddingBottom;
+        public static final int mapbox_LocationComponent_mapbox_iconPaddingLeft;
+        public static final int mapbox_LocationComponent_mapbox_iconPaddingRight;
+        public static final int mapbox_LocationComponent_mapbox_iconPaddingTop;
+        public static final int mapbox_LocationComponent_mapbox_layer_above;
+        public static final int mapbox_LocationComponent_mapbox_layer_below;
+        public static final int mapbox_LocationComponent_mapbox_maxZoomIconScale;
+        public static final int mapbox_LocationComponent_mapbox_minZoomIconScale;
+        public static final int mapbox_LocationComponent_mapbox_pulsingLocationCircleAlpha;
+        public static final int mapbox_LocationComponent_mapbox_pulsingLocationCircleColor;
+        public static final int mapbox_LocationComponent_mapbox_pulsingLocationCircleDuration;
+        public static final int mapbox_LocationComponent_mapbox_pulsingLocationCircleEnabled;
+        public static final int mapbox_LocationComponent_mapbox_pulsingLocationCircleFadeEnabled;
+        public static final int mapbox_LocationComponent_mapbox_pulsingLocationCircleInterpolator;
+        public static final int mapbox_LocationComponent_mapbox_pulsingLocationCircleRadius;
+        public static final int mapbox_LocationComponent_mapbox_staleStateTimeout;
+        public static final int mapbox_LocationComponent_mapbox_trackingAnimationDurationMultiplier;
+        public static final int mapbox_LocationComponent_mapbox_trackingGesturesManagement;
+        public static final int mapbox_LocationComponent_mapbox_trackingInitialMoveThreshold;
+        public static final int mapbox_LocationComponent_mapbox_trackingMultiFingerMoveThreshold;
+        public static final int[] mapbox_MapView;
+        public static final int mapbox_MapView_mapbox_apiBaseUri;
+        public static final int mapbox_MapView_mapbox_apiBaseUrl;
+        public static final int mapbox_MapView_mapbox_cameraBearing;
+        public static final int mapbox_MapView_mapbox_cameraPitchMax;
+        public static final int mapbox_MapView_mapbox_cameraPitchMin;
+        public static final int mapbox_MapView_mapbox_cameraTargetLat;
+        public static final int mapbox_MapView_mapbox_cameraTargetLng;
+        public static final int mapbox_MapView_mapbox_cameraTilt;
+        public static final int mapbox_MapView_mapbox_cameraZoom;
+        public static final int mapbox_MapView_mapbox_cameraZoomMax;
+        public static final int mapbox_MapView_mapbox_cameraZoomMin;
+        public static final int mapbox_MapView_mapbox_cross_source_collisions;
+        public static final int mapbox_MapView_mapbox_enableTilePrefetch;
+        public static final int mapbox_MapView_mapbox_enableZMediaOverlay;
+        public static final int mapbox_MapView_mapbox_foregroundLoadColor;
+        public static final int mapbox_MapView_mapbox_localIdeographEnabled;
+        public static final int mapbox_MapView_mapbox_localIdeographFontFamilies;
+        public static final int mapbox_MapView_mapbox_localIdeographFontFamily;
+        public static final int mapbox_MapView_mapbox_pixelRatio;
+        public static final int mapbox_MapView_mapbox_prefetchZoomDelta;
+        public static final int mapbox_MapView_mapbox_renderTextureMode;
+        public static final int mapbox_MapView_mapbox_renderTextureTranslucentSurface;
+        public static final int mapbox_MapView_mapbox_uiAttribution;
+        public static final int mapbox_MapView_mapbox_uiAttributionGravity;
+        public static final int mapbox_MapView_mapbox_uiAttributionMarginBottom;
+        public static final int mapbox_MapView_mapbox_uiAttributionMarginLeft;
+        public static final int mapbox_MapView_mapbox_uiAttributionMarginRight;
+        public static final int mapbox_MapView_mapbox_uiAttributionMarginTop;
+        public static final int mapbox_MapView_mapbox_uiAttributionTintColor;
+        public static final int mapbox_MapView_mapbox_uiCompass;
+        public static final int mapbox_MapView_mapbox_uiCompassDrawable;
+        public static final int mapbox_MapView_mapbox_uiCompassFadeFacingNorth;
+        public static final int mapbox_MapView_mapbox_uiCompassGravity;
+        public static final int mapbox_MapView_mapbox_uiCompassMarginBottom;
+        public static final int mapbox_MapView_mapbox_uiCompassMarginLeft;
+        public static final int mapbox_MapView_mapbox_uiCompassMarginRight;
+        public static final int mapbox_MapView_mapbox_uiCompassMarginTop;
+        public static final int mapbox_MapView_mapbox_uiDoubleTapGestures;
+        public static final int mapbox_MapView_mapbox_uiHorizontalScrollGestures;
+        public static final int mapbox_MapView_mapbox_uiLogo;
+        public static final int mapbox_MapView_mapbox_uiLogoGravity;
+        public static final int mapbox_MapView_mapbox_uiLogoMarginBottom;
+        public static final int mapbox_MapView_mapbox_uiLogoMarginLeft;
+        public static final int mapbox_MapView_mapbox_uiLogoMarginRight;
+        public static final int mapbox_MapView_mapbox_uiLogoMarginTop;
+        public static final int mapbox_MapView_mapbox_uiQuickZoomGestures;
+        public static final int mapbox_MapView_mapbox_uiRotateGestures;
+        public static final int mapbox_MapView_mapbox_uiScrollGestures;
+        public static final int mapbox_MapView_mapbox_uiTiltGestures;
+        public static final int mapbox_MapView_mapbox_uiZoomGestures;
+
+        static {
+            styleable.ColorStateListItem = new int[]{0x10101A5, 0x101031F, 0x7F04003B};  // attr:alpha
+            styleable.CoordinatorLayout = new int[]{0x7F0402F6, 0x7F04049E};  // attr:keylines
+            styleable.CoordinatorLayout_Layout = new int[]{0x10100B3, 0x7F0402FC, 0x7F0402FD, 0x7F040300, 0x7F04032C, 0x7F040335, 0x7F040336};  // attr:layout_anchor
+            styleable.FontFamily = new int[]{0x7F040190, 0x7F040191, 0x7F040192, 0x7F040193, 0x7F040194, 0x7F040195};  // attr:fontProviderAuthority
+            styleable.FontFamilyFont = new int[]{0x1010532, 0x1010533, 0x101053F, 0x101056F, 0x1010570, 0x7F04018E, 0x7F040196, 0x7F040197, 0x7F040198, 0x7F04052E};  // attr:font
+            styleable.GradientColor = new int[]{0x101019D, 0x101019E, 0x10101A1, 0x10101A2, 0x10101A3, 0x10101A4, 0x1010201, 0x101020B, 0x1010510, 0x1010511, 0x1010512, 0x1010513};
+            styleable.GradientColorItem = new int[]{0x10101A5, 0x1010514};
+            styleable.LoadingImageView = new int[]{0x7F0400E3, 0x7F0402C5, 0x7F0402C6};  // attr:circleCrop
+            styleable.SignInButton = new int[]{0x7F0400AD, 0x7F0400FB, 0x7F040449};  // attr:buttonSize
+            styleable.mapbox_BubbleLayout = new int[]{0x7F04036C, 0x7F04036D, 0x7F04036E, 0x7F04036F, 0x7F040370, 0x7F040371, 0x7F040372, 0x7F040373};  // attr:mapbox_bl_arrowDirection
+            styleable.mapbox_LocationComponent = new int[]{0x7F040361, 0x7F040362, 0x7F040363, 0x7F040366, 0x7F040367, 0x7F040368, 0x7F040369, 0x7F04036A, 0x7F04036B, 0x7F04037D, 0x7F04037F, 0x7F040380, 0x7F040383, 0x7F040384, 0x7F040386, 0x7F040387, 0x7F040388, 0x7F040389, 0x7F04038A, 0x7F04038B, 0x7F04038C, 0x7F04038D, 0x7F04038E, 0x7F040392, 0x7F040393, 0x7F040396, 0x7F040397, 0x7F040398, 0x7F040399, 0x7F04039A, 0x7F04039B, 0x7F04039C, 0x7F04039F, 0x7F0403A0, 0x7F0403A1, 0x7F0403A2, 0x7F0403A3};  // attr:mapbox_accuracyAlpha
+            styleable.mapbox_MapView = new int[]{0x7F040364, 0x7F040365, 0x7F040374, 0x7F040375, 0x7F040376, 0x7F040377, 0x7F040378, 0x7F040379, 0x7F04037A, 0x7F04037B, 0x7F04037C, 0x7F04037E, 0x7F040381, 0x7F040382, 0x7F040385, 0x7F04038F, 0x7F040390, 0x7F040391, 0x7F040394, 0x7F040395, 0x7F04039D, 0x7F04039E, 0x7F0403A4, 0x7F0403A5, 0x7F0403A6, 0x7F0403A7, 0x7F0403A8, 0x7F0403A9, 0x7F0403AA, 0x7F0403AB, 0x7F0403AC, 0x7F0403AD, 0x7F0403AE, 0x7F0403AF, 0x7F0403B0, 0x7F0403B1, 0x7F0403B2, 0x7F0403B3, 0x7F0403B4, 0x7F0403B5, 0x7F0403B6, 0x7F0403B7, 0x7F0403B8, 0x7F0403B9, 0x7F0403BA, 0x7F0403BB, 0x7F0403BC, 0x7F0403BD, 0x7F0403BE, 0x7F0403BF};  // attr:mapbox_apiBaseUri
+        }
+    }
+
+}
+

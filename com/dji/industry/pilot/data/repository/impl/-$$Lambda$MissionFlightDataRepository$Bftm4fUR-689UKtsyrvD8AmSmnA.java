@@ -1,0 +1,18 @@
+package com.dji.industry.pilot.data.repository.impl;
+
+import com.dji.industry.pilot.data.model.missionflight.StripMissionModel;
+import io.reactivex.CompletableEmitter;
+import io.reactivex.CompletableOnSubscribe;
+
+public final class -..Lambda.MissionFlightDataRepository.Bftm4fUR-689UKtsyrvD8AmSmnA implements CompletableOnSubscribe {
+    private final MissionFlightDataRepository f$0;
+    private final StripMissionModel f$1;
+
+    public -..Lambda.MissionFlightDataRepository.Bftm4fUR-689UKtsyrvD8AmSmnA(MissionFlightDataRepository missionFlightDataRepository0, StripMissionModel stripMissionModel0) {
+    }
+
+    @Override  // io.reactivex.CompletableOnSubscribe
+    public final void subscribe(CompletableEmitter completableEmitter0) {
+    }
+}
+

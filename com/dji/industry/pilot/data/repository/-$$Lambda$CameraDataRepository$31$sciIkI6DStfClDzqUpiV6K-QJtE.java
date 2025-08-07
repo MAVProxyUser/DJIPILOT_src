@@ -1,0 +1,18 @@
+package com.dji.industry.pilot.data.repository;
+
+import dji.keysdk.KeyManager;
+import dji.keysdk.callback.KeyListener;
+import io.reactivex.functions.Cancellable;
+
+public final class -..Lambda.CameraDataRepository.31.sciIkI6DStfClDzqUpiV6K-QJtE implements Cancellable {
+    private final KeyManager f$0;
+    private final KeyListener f$1;
+
+    public -..Lambda.CameraDataRepository.31.sciIkI6DStfClDzqUpiV6K-QJtE(KeyManager keyManager0, KeyListener keyListener0) {
+    }
+
+    @Override  // io.reactivex.functions.Cancellable
+    public final void cancel() {
+    }
+}
+

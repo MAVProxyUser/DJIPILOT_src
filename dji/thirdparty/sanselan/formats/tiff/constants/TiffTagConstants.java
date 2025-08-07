@@ -1,0 +1,85 @@
+package dji.thirdparty.sanselan.formats.tiff.constants;
+
+public interface TiffTagConstants extends TiffDirectoryConstants, TiffFieldTypeConstants {
+    public static final TagInfo[] ALL_TIFF_TAGS;
+    public static final TagInfo TIFF_TAG_ARTIST;
+    public static final TagInfo TIFF_TAG_BITS_PER_SAMPLE;
+    public static final TagInfo TIFF_TAG_CELL_LENGTH;
+    public static final TagInfo TIFF_TAG_CELL_WIDTH;
+    public static final TagInfo TIFF_TAG_COLOR_MAP;
+    public static final TagInfo TIFF_TAG_COMPRESSION;
+    public static final TagInfo TIFF_TAG_COPYRIGHT;
+    public static final TagInfo TIFF_TAG_DATE_TIME;
+    public static final TagInfo TIFF_TAG_DOCUMENT_NAME;
+    public static final TagInfo TIFF_TAG_DOT_RANGE;
+    public static final TagInfo TIFF_TAG_EXTRA_SAMPLES;
+    public static final TagInfo TIFF_TAG_FILL_ORDER;
+    public static final TagInfo TIFF_TAG_FREE_BYTE_COUNTS;
+    public static final TagInfo TIFF_TAG_FREE_OFFSETS;
+    public static final TagInfo TIFF_TAG_GRAY_RESPONSE_CURVE;
+    public static final TagInfo TIFF_TAG_GRAY_RESPONSE_UNIT;
+    public static final TagInfo TIFF_TAG_HALFTONE_HINTS;
+    public static final TagInfo TIFF_TAG_HOST_COMPUTER;
+    public static final TagInfo TIFF_TAG_IMAGE_DESCRIPTION;
+    public static final TagInfo TIFF_TAG_IMAGE_LENGTH;
+    public static final TagInfo TIFF_TAG_IMAGE_WIDTH;
+    public static final TagInfo TIFF_TAG_INK_NAMES;
+    public static final TagInfo TIFF_TAG_INK_SET;
+    public static final TagInfo TIFF_TAG_JPEG_ACTABLES;
+    public static final TagInfo TIFF_TAG_JPEG_DCTABLES;
+    public static final TagInfo TIFF_TAG_JPEG_INTERCHANGE_FORMAT;
+    public static final TagInfo TIFF_TAG_JPEG_INTERCHANGE_FORMAT_LENGTH;
+    public static final TagInfo TIFF_TAG_JPEG_LOSSLESS_PREDICTORS;
+    public static final TagInfo TIFF_TAG_JPEG_POINT_TRANSFORMS;
+    public static final TagInfo TIFF_TAG_JPEG_PROC;
+    public static final TagInfo TIFF_TAG_JPEG_QTABLES;
+    public static final TagInfo TIFF_TAG_JPEG_RESTART_INTERVAL;
+    public static final TagInfo TIFF_TAG_MAKE;
+    public static final TagInfo TIFF_TAG_MAX_SAMPLE_VALUE;
+    public static final TagInfo TIFF_TAG_MIN_SAMPLE_VALUE;
+    public static final TagInfo TIFF_TAG_MODEL;
+    public static final TagInfo TIFF_TAG_NEW_SUBFILE_TYPE;
+    public static final TagInfo TIFF_TAG_NUMBER_OF_INKS;
+    public static final TagInfo TIFF_TAG_ORIENTATION;
+    public static final TagInfo TIFF_TAG_PAGE_NAME;
+    public static final TagInfo TIFF_TAG_PAGE_NUMBER;
+    public static final TagInfo TIFF_TAG_PHOTOMETRIC_INTERPRETATION;
+    public static final TagInfo TIFF_TAG_PLANAR_CONFIGURATION;
+    public static final TagInfo TIFF_TAG_PREDICTOR;
+    public static final TagInfo TIFF_TAG_PRIMARY_CHROMATICITIES;
+    public static final TagInfo TIFF_TAG_REFERENCE_BLACK_WHITE;
+    public static final TagInfo TIFF_TAG_RESOLUTION_UNIT;
+    public static final TagInfo TIFF_TAG_ROWS_PER_STRIP;
+    public static final TagInfo TIFF_TAG_SAMPLES_PER_PIXEL;
+    public static final TagInfo TIFF_TAG_SAMPLE_FORMAT;
+    public static final TagInfo TIFF_TAG_SMAX_SAMPLE_VALUE;
+    public static final TagInfo TIFF_TAG_SMIN_SAMPLE_VALUE;
+    public static final TagInfo TIFF_TAG_SOFTWARE;
+    public static final TagInfo TIFF_TAG_STRIP_BYTE_COUNTS;
+    public static final TagInfo TIFF_TAG_STRIP_OFFSETS;
+    public static final TagInfo TIFF_TAG_SUBFILE_TYPE;
+    public static final TagInfo TIFF_TAG_T4_OPTIONS;
+    public static final TagInfo TIFF_TAG_T6_OPTIONS;
+    public static final TagInfo TIFF_TAG_TARGET_PRINTER;
+    public static final TagInfo TIFF_TAG_THRESHHOLDING;
+    public static final TagInfo TIFF_TAG_TILE_BYTE_COUNTS;
+    public static final TagInfo TIFF_TAG_TILE_LENGTH;
+    public static final TagInfo TIFF_TAG_TILE_OFFSETS;
+    public static final TagInfo TIFF_TAG_TILE_WIDTH;
+    public static final TagInfo TIFF_TAG_TRANSFER_FUNCTION;
+    public static final TagInfo TIFF_TAG_TRANSFER_RANGE;
+    public static final TagInfo TIFF_TAG_UNKNOWN;
+    public static final TagInfo TIFF_TAG_WHITE_POINT;
+    public static final TagInfo TIFF_TAG_XMP;
+    public static final TagInfo TIFF_TAG_XPOSITION;
+    public static final TagInfo TIFF_TAG_XRESOLUTION;
+    public static final TagInfo TIFF_TAG_YCBCR_COEFFICIENTS;
+    public static final TagInfo TIFF_TAG_YCBCR_POSITIONING;
+    public static final TagInfo TIFF_TAG_YCBCR_SUB_SAMPLING;
+    public static final TagInfo TIFF_TAG_YPOSITION;
+    public static final TagInfo TIFF_TAG_YRESOLUTION;
+
+    static {
+    }
+}
+

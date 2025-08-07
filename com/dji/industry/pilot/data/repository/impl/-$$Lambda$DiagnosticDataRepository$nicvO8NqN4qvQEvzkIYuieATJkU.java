@@ -1,0 +1,18 @@
+package com.dji.industry.pilot.data.repository.impl;
+
+import com.dji.diagnostic.log.processor.LogProcessModel;
+import io.reactivex.ObservableEmitter;
+import io.reactivex.ObservableOnSubscribe;
+
+public final class -..Lambda.DiagnosticDataRepository.nicvO8NqN4qvQEvzkIYuieATJkU implements ObservableOnSubscribe {
+    private final DiagnosticDataRepository f$0;
+    private final LogProcessModel f$1;
+
+    public -..Lambda.DiagnosticDataRepository.nicvO8NqN4qvQEvzkIYuieATJkU(DiagnosticDataRepository diagnosticDataRepository0, LogProcessModel logProcessModel0) {
+    }
+
+    @Override  // io.reactivex.ObservableOnSubscribe
+    public final void subscribe(ObservableEmitter observableEmitter0) {
+    }
+}
+

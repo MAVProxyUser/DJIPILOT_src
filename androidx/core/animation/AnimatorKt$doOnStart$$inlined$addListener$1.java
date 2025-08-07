@@ -1,0 +1,29 @@
+package androidx.core.animation;
+
+import android.animation.Animator.AnimatorListener;
+import android.animation.Animator;
+import kotlin.jvm.functions.Function1;
+
+public final class AnimatorKt.doOnStart..inlined.addListener.1 implements Animator.AnimatorListener {
+    final Function1 IY;
+
+    public AnimatorKt.doOnStart..inlined.addListener.1(Function1 function10) {
+    }
+
+    @Override  // android.animation.Animator$AnimatorListener
+    public void onAnimationCancel(Animator animator0) {
+    }
+
+    @Override  // android.animation.Animator$AnimatorListener
+    public void onAnimationEnd(Animator animator0) {
+    }
+
+    @Override  // android.animation.Animator$AnimatorListener
+    public void onAnimationRepeat(Animator animator0) {
+    }
+
+    @Override  // android.animation.Animator$AnimatorListener
+    public void onAnimationStart(Animator animator0) {
+    }
+}
+

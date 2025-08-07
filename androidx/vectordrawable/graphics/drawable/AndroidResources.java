@@ -1,0 +1,85 @@
+package androidx.vectordrawable.graphics.drawable;
+
+class AndroidResources {
+    static final int[] aQL;
+    static final int aQM;
+    static final int aQN;
+    static final int aQO;
+    static final int aQP;
+    static final int aQQ;
+    static final int aQR;
+    static final int aQS;
+    static final int aQT;
+    static final int aQU;
+    static final int[] aQV;
+    static final int aQW;
+    static final int aQX;
+    static final int aQY;
+    static final int aQZ;
+    static final int aRA;
+    public static final int[] aRB;
+    public static final int aRC;
+    public static final int aRD;
+    public static final int aRE;
+    public static final int aRF;
+    public static final int aRG;
+    public static final int aRH;
+    public static final int aRI;
+    public static final int aRJ;
+    public static final int[] aRK;
+    public static final int aRL;
+    public static final int[] aRM;
+    public static final int aRN;
+    public static final int aRO;
+    public static final int aRP;
+    public static final int aRQ;
+    public static final int[] aRR;
+    public static final int aRS;
+    public static final int aRT;
+    public static final int aRU;
+    public static final int aRV;
+    public static final int[] aRW;
+    public static final int aRX;
+    public static final int aRY;
+    public static final int aRZ;
+    static final int aRa;
+    static final int aRb;
+    static final int aRc;
+    static final int aRd;
+    static final int[] aRe;
+    static final int aRf;
+    static final int aRg;
+    static final int aRh;
+    static final int aRi;
+    static final int aRj;
+    static final int aRk;
+    static final int aRl;
+    static final int aRm;
+    static final int aRn;
+    static final int aRo;
+    static final int aRp;
+    static final int aRq;
+    static final int aRr;
+    static final int aRs;
+    static final int[] aRt;
+    static final int aRu;
+    static final int aRv;
+    static final int[] aRw;
+    static final int aRx;
+    static final int[] aRy;
+    static final int aRz;
+    public static final int aSa;
+    public static final int[] aSb;
+    public static final int aSc;
+    public static final int aSd;
+    public static final int aSe;
+    public static final int aSf;
+    public static final int aSg;
+    public static final int aSh;
+    public static final int aSi;
+    public static final int aSj;
+
+    static {
+    }
+}
+

@@ -1,0 +1,15 @@
+package com.dji.industry.pilot.flightbase.setting.omniperception.view;
+
+import io.reactivex.functions.Consumer;
+
+public final class -..Lambda.OmniCommonMenuView.ysbmeRz_iNMKCZwnVP4UgAO0NTY implements Consumer {
+    private final OmniCommonMenuView f$0;
+
+    public -..Lambda.OmniCommonMenuView.ysbmeRz_iNMKCZwnVP4UgAO0NTY(OmniCommonMenuView omniCommonMenuView0) {
+    }
+
+    @Override  // io.reactivex.functions.Consumer
+    public final void accept(Object object0) {
+    }
+}
+

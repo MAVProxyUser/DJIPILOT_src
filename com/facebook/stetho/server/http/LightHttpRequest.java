@@ -1,0 +1,14 @@
+package com.facebook.stetho.server.http;
+
+import android.net.Uri;
+
+public class LightHttpRequest extends LightHttpMessage {
+    public String method;
+    public String protocol;
+    public Uri uri;
+
+    @Override  // com.facebook.stetho.server.http.LightHttpMessage
+    public void reset() {
+    }
+}
+

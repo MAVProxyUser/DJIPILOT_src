@@ -1,0 +1,8 @@
+package org.apache.commons.cli;
+
+public class GnuParser extends Parser {
+    @Override  // org.apache.commons.cli.Parser
+    protected String[] flatten(Options options0, String[] arr_s, boolean z) {
+    }
+}
+

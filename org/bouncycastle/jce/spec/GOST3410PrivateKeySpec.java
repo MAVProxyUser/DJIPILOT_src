@@ -1,0 +1,28 @@
+package org.bouncycastle.jce.spec;
+
+import java.math.BigInteger;
+import java.security.spec.KeySpec;
+
+public class GOST3410PrivateKeySpec implements KeySpec {
+    private BigInteger a;
+    private BigInteger p;
+    private BigInteger q;
+    private BigInteger x;
+
+    public GOST3410PrivateKeySpec(BigInteger bigInteger0, BigInteger bigInteger1, BigInteger bigInteger2, BigInteger bigInteger3) {
+    }
+
+    public BigInteger getA() {
+        return this.a;
+    }
+
+    public BigInteger getP() {
+    }
+
+    public BigInteger getQ() {
+    }
+
+    public BigInteger getX() {
+    }
+}
+

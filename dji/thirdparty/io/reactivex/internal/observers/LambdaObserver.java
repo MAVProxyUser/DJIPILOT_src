@@ -1,0 +1,43 @@
+package dji.thirdparty.io.reactivex.internal.observers;
+
+import dji.thirdparty.io.reactivex.Observer;
+import dji.thirdparty.io.reactivex.disposables.Disposable;
+import dji.thirdparty.io.reactivex.functions.Action;
+import dji.thirdparty.io.reactivex.functions.Consumer;
+import java.util.concurrent.atomic.AtomicReference;
+
+public final class LambdaObserver extends AtomicReference implements Observer, Disposable {
+    final Action onComplete;
+    final Consumer onError;
+    final Consumer onNext;
+    final Consumer onSubscribe;
+    private static final long serialVersionUID;
+
+    public LambdaObserver(Consumer consumer0, Consumer consumer1, Action action0, Consumer consumer2) {
+    }
+
+    @Override  // dji.thirdparty.io.reactivex.disposables.Disposable
+    public void dispose() {
+    }
+
+    @Override  // dji.thirdparty.io.reactivex.disposables.Disposable
+    public boolean isDisposed() {
+    }
+
+    @Override  // dji.thirdparty.io.reactivex.Observer
+    public void onComplete() {
+    }
+
+    @Override  // dji.thirdparty.io.reactivex.Observer
+    public void onError(Throwable throwable0) {
+    }
+
+    @Override  // dji.thirdparty.io.reactivex.Observer
+    public void onNext(Object object0) {
+    }
+
+    @Override  // dji.thirdparty.io.reactivex.Observer
+    public void onSubscribe(Disposable disposable0) {
+    }
+}
+

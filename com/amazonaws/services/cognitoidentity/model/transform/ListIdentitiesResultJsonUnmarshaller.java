@@ -1,0 +1,20 @@
+package com.amazonaws.services.cognitoidentity.model.transform;
+
+import com.amazonaws.services.cognitoidentity.model.ListIdentitiesResult;
+import com.amazonaws.transform.JsonUnmarshallerContext;
+import com.amazonaws.transform.Unmarshaller;
+
+public class ListIdentitiesResultJsonUnmarshaller implements Unmarshaller {
+    private static ListIdentitiesResultJsonUnmarshaller instance;
+
+    public static ListIdentitiesResultJsonUnmarshaller getInstance() {
+    }
+
+    public ListIdentitiesResult unmarshall(JsonUnmarshallerContext jsonUnmarshallerContext0) throws Exception {
+    }
+
+    @Override  // com.amazonaws.transform.Unmarshaller
+    public Object unmarshall(Object object0) throws Exception {
+    }
+}
+

@@ -1,0 +1,16 @@
+package com.dji.industry.pilot.upgrade.database.manager;
+
+import dji.common.error.DJIError;
+import dji.common.util.CommonCallbacks.CompletionCallback;
+
+public final class -..Lambda.CSDKDatabaseUpgradeManager.zhstnVyz5qPuzEckaXU8qN1Ekfw implements CompletionCallback {
+    private final CSDKDatabaseUpgradeManager f$0;
+
+    public -..Lambda.CSDKDatabaseUpgradeManager.zhstnVyz5qPuzEckaXU8qN1Ekfw(CSDKDatabaseUpgradeManager cSDKDatabaseUpgradeManager0) {
+    }
+
+    @Override  // dji.common.util.CommonCallbacks$CompletionCallback
+    public final void onResult(DJIError dJIError0) {
+    }
+}
+
